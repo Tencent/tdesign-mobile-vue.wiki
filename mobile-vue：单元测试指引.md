@@ -56,6 +56,6 @@ npm run update:coverage-badge
 npm run test:snap-update
 ```
 
-2. 如果遇到问题也可以在该 `[issue](https://github.com/Tencent/tdesign-mobile-vue/issues/271)` 中向我们寻求帮助。
+2. 如果遇到问题也可以在该 [issue](https://github.com/Tencent/tdesign-mobile-vue/issues/271) 中向我们寻求帮助。
 
 > 【不推荐】自动化生成组件的 `props` 测试用例，请通过api工具，执行 `npm run api:docs Button 'Vue(Mobile)' isUseUnitTest`。 (以 `Button` 为例)
