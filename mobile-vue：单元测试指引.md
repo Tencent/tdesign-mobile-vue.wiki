@@ -39,6 +39,12 @@ npm run test:unit-coverage
 
 > 红色部分表示没有覆盖的语句，绿色表示覆盖，绿色的文字表示执行的次数
 
+值得一提的是，Vitest 提供了一个专门的 UI 界面来查看并与测试交互。你可以通过以下命令运行：
+```bash
+npm run test:unit-gui
+npm run test:unit-gui button //指定组件
+```
+
 ###  2.5 生成徽章
 完成测试用例之后，需要通过徽章的形式，展示目前组件的测试覆盖率，使用以下命令，更新测试覆盖率
 ```bash
