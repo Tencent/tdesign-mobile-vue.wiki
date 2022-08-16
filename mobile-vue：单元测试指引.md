@@ -10,9 +10,37 @@
 由于已经给所有组件的 `DEMO` 都添加了 `snapshot` 测试，因此不需要给组件本身添加 `snapshot` 测试。
 
 ### 要求：
-每一个组件都需要测试四块内容： `props`、`events`、`slots`、`functions`。
+1. 每一个组件都需要测试四块内容： `props`、`events`、`slots`、`functions`。
+> `describe` 套件嵌套关系呈现：
+> 
+> <img width="401" alt="截屏2022-08-16 10 54 20" src="https://user-images.githubusercontent.com/51158141/184788724-02add2a1-fc33-4c0a-a8fc-27c8f8adb6fe.png">
+```js
+describe('fab', () => {
+  describe('props', () => {
+    it(': icon', () => {});
 
-每个组件测试的覆盖率要至少达到 80% 以上。（测试覆盖率包括 `lines`、`statements`、`functions`、`branches`）
+    it(': text', async () => {});
+
+    it(': style', () => {});
+
+    it(': buttonProps', () => {});
+  })
+
+  describe('slots', () => {
+    it(': icon', () => {});
+  })
+
+  describe('event', () => {
+    it(': click', async () => {
+     
+    });
+  })
+})
+
+```
+
+
+2. 每个组件测试的覆盖率要至少达到 80% 以上。（测试覆盖率包括 `lines`、`statements`、`functions`、`branches`）
 
 ### 相关资料
 Vitest 单元测试框架：[文档](https://cn.vitest.dev/guide/)
