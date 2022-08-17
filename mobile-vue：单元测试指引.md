@@ -4,7 +4,7 @@
 ##  2 单元测试
 
 ### 2.1 创建单测文件
-在对应组件下新建 `__test__/index.test.jsx` 文件。
+在对应组件下新建一个 `__test__/index.test.jsx` 文件（avatar&avatar-group、tag&checkTag使用同一个测试文件，用 `describe` 区分即可）。
 
 ###  2.2  编写单元测试内容
 由于已经给所有组件的 `DEMO` 都添加了 `snapshot` 测试，因此不需要给组件本身添加 `snapshot` 测试。
@@ -19,33 +19,31 @@ describe('fab', () => {
   describe('props', () => {
     it(': icon', () => {});
 
-    it(': text', async () => {});
+    it(': text', () => {});
 
-    it(': style', () => {});
+    ···
 
-    it(': buttonProps', () => {});
   })
 
   describe('slots', () => {
     it(': icon', () => {});
+    ···
   })
 
   describe('event', () => {
-    it(': click', async () => {
-     
-    });
+    it(': click', async () => {});
+    ···
   })
 })
 
 ```
-
 
 2. 每个组件测试的覆盖率要至少达到 80% 以上。（测试覆盖率包括 `lines`、`statements`、`functions`、`branches`）
 
 ### 相关资料
 Vitest 单元测试框架：[文档](https://cn.vitest.dev/guide/)
 
-> 如果使用 VSCode 编辑器的话，可以使用 `vtest` 快捷指令快速生成模板：
+> 【todo】如果使用 VSCode 编辑器的话，可以使用 `vtest` 快捷指令快速生成模板
 
 ###  2.3 检测测试用例
 如果写的是 `Button` 组件的测试用例，可通过命令行，单独执行 `Button` 组件的测试用例，减少运行时间，如下所示。
