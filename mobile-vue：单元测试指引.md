@@ -85,6 +85,7 @@ npm run update:coverage-badge
 
 1. 如果更新了组件 demo，需要更新 `snapshot`
 ```bash
+npm run test:demo
 npm run test:snap-update
 ```
 
