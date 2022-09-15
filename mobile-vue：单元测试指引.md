@@ -71,12 +71,6 @@ npm run test:unit-gui
 npm run test:unit-gui button //指定组件
 ```
 
-###  2.5 生成徽章
-完成测试用例之后，需要通过徽章的形式，展示目前组件的测试覆盖率，使用以下命令，更新测试覆盖率
-```bash
-npm run update:coverage-badge
-```
-
 ##  3 提交代码
 最后就可以提交代码了。
 恭喜你，成功完成一份单元测试，往更专业的前端更进一步!!
