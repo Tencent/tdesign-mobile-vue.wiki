@@ -4,7 +4,7 @@
 ##  2 单元测试
 
 ### 2.1 创建单测文件
-在对应组件下新建一个 `__test__/index.test.jsx` 文件（avatar&avatar-group、tag&checkTag使用同一个测试文件，用 `describe` 区分即可）。
+在对应组件下新建一个 `__test__/index.test.tsx` 文件（avatar&avatar-group、tag&checkTag使用同一个测试文件，用 `describe` 区分即可）。
 
 ###  2.2  编写单元测试内容
 由于已经给所有组件的 `DEMO` 都添加了 `snapshot` 测试，因此不需要给组件本身添加 `snapshot` 测试。
