@@ -29,3 +29,10 @@ npm run dev
 ⚠️2. 由于`tdesign-mobile-vue` 和 `tdesign-mobile-react` 共用一套 样式 和 `api` 文档，因此如果你更新了 `common` 库的内容，也需要同步修改 `tdesign-mobile-react `库，要求同上。
 ### 3. 对齐视觉稿
 视觉稿：[地址](https://codesign.qq.com/app/design/NlO1ZnV4YJZLMV2/card)
+
+### 4. Demo示例改动，需要重新更新Demo快照
+
+```
+npm run test:demo
+npm run test:snap-update
+```
