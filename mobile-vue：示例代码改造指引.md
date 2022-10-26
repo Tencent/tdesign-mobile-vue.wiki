@@ -30,7 +30,15 @@ npm run dev
 ### 3. 对齐视觉稿
 视觉稿：[地址](https://codesign.qq.com/app/design/NlO1ZnV4YJZLMV2/card)
 
-### 4. Demo示例改动，需要先重新更新Demo快照，然后执行测试，测试通过后再提交PR
+### 4. 调试
+通过 `npm run dev` 测试官网的示例代码是否符合预期
+```
+npm run dev
+```
+  - 官网右侧的demo示例能否正常展示 && 交互是否正常
+  - 官网左边的示例代码是否正常展示
+
+### 5. Demo示例改动，需要先重新更新Demo快照，然后执行测试，测试通过后再提交PR
 
 ```
 // 更新 demo 快照
