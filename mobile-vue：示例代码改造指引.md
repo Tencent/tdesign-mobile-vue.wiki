@@ -30,9 +30,13 @@ npm run dev
 ### 3. 对齐视觉稿
 视觉稿：[地址](https://codesign.qq.com/app/design/NlO1ZnV4YJZLMV2/card)
 
-### 4. Demo示例改动，需要先重新更新Demo快照，再提交PR
+### 4. Demo示例改动，需要先重新更新Demo快照，然后执行测试，测试通过后再提交PR
 
 ```
+// 更新 demo 快照
 npm run test:demo
 npm run test:snap-update
+
+// 执行测试
+npm run test
 ```
