@@ -26,7 +26,7 @@ npm run dev
 ⚠️1. 左侧的 "描述性文字" 和  `code` 在 `src/_common/docs/mobile/api/notice-bar.md` 处修改，修改后需要另外提 `pr` 到 `tdesign-common` 库。
 
 ### 3. 对齐视觉稿
-视觉稿：[地址](https://codesign.qq.com/app/design/NlO1ZnV4YJZLMV2/card)
+视觉稿：[地址](https://codesign.qq.com/app/design/kv8398dMMM9nKeg/card)
 
 ### 4. 调试
 通过 `npm run dev` 测试官网的示例代码是否符合预期
