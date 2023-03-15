@@ -1,6 +1,5 @@
 ## 相关仓库github地址
 - [tdesign-mobile-vue库](https://github.com/Tencent/tdesign-mobile-vue)
-- [tdesign-mobile-react库](https://github.com/Tencent/tdesign-mobile-react)
 - [tdesign-common库](https://github.com/Tencent/tdesign-common)
 
 ## 运行项目
@@ -26,7 +25,6 @@ npm run dev
 
 ⚠️1. 左侧的 "描述性文字" 和  `code` 在 `src/_common/docs/mobile/api/notice-bar.md` 处修改，修改后需要另外提 `pr` 到 `tdesign-common` 库。
 
-⚠️2. 由于`tdesign-mobile-vue` 和 `tdesign-mobile-react` 共用一套 样式 和 `api` 文档，因此如果你更新了 `common` 库的内容，也需要同步修改 `tdesign-mobile-react `库，要求同上。
 ### 3. 对齐视觉稿
 视觉稿：[地址](https://codesign.qq.com/app/design/NlO1ZnV4YJZLMV2/card)
 
